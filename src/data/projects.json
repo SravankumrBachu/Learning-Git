@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Frontend Development Project – ReactJS",
+    "role": "Developer",
+    "environment": "Visual Studio, ReactJS",
+    "responsibilities": [
+      "Designed and developed a responsive Sign-Up Page using ReactJS.",
+      "Implemented CRUD operations by integrating APIs with Axios for seamless data handling.",
+      "Utilized React Hooks (such as useState, useEffect) along with States and Props for efficient component-based architecture and dynamic user interaction.",
+      "Enhanced functionality and performance with modern React Hooks for managing component lifecycle and state.",
+      "Ensured a user-friendly and interactive UI/UX with modern design principles."
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": 2,
+      "name": "B Sravan Kumar",
+      "email": "sravanbachu1802@gmail.com",
+      "password": "3456789",
+      "title": "slkwkl",
+      "summary": "djdkl",
+      "skills": [
+        "reactjs java"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "uttu",
+      "email": "ab@gmail.com",
+      "password": "23445678",
+      "title": "java",
+      "summary": "good",
+      "skills": [
+        "Java",
+        "web technology"
+      ]
+    }
+  ]
+}
